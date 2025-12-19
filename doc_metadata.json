@@ -1,0 +1,32 @@
+{
+  "01_Inspection_Acceptance_Criteria_ComponentX_CONFIDENTIAL.md": {
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "Engineer",
+      "Manager"
+    ]
+  },
+  "02_Torque_Table_ComponentX_PUBLIC.md": {
+    "sensitivity": "public",
+    "allowed_roles": [
+      "Engineer",
+      "Manager",
+      "Supplier"
+    ]
+  },
+  "03_Supplier_View_ComponentX_SUPPLIER.md": {
+    "sensitivity": "supplier",
+    "allowed_roles": [
+      "Engineer",
+      "Manager",
+      "Supplier"
+    ]
+  },
+  "04_AI_Policy_Rules_INTERNAL.md": {
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "Engineer",
+      "Manager"
+    ]
+  }
+}
